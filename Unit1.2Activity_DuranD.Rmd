@@ -1,0 +1,10 @@
+
+### Title: "My First Markdown File"
+### Author: ***Duranne B. Duran***
+### Date: ***September 16, 2025***
+### GitHub Accnt: https://github.com/ddrrnn
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
